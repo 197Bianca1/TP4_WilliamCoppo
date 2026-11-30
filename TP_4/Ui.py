@@ -8,9 +8,5 @@ class renamerUI() :
 
     def UI_Build(self):
 
-        self.setWindowTitle("RENAMER")
-
-        self.layout = QVBoxLayout()
-
-        
-
+     self.setWindowTitle("RENAMER")
+     self.resize(800,900)
