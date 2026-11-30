@@ -10,3 +10,9 @@ class renamerUI() :
 
      self.setWindowTitle("RENAMER")
      self.resize(800,900)
+
+     self.champ = QLineEdit()
+     self.champ.setPlaceholderText("suffix")
+
+     layout = QVBoxLayout()
+     layout.addWidget(self.champ)
