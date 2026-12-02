@@ -90,3 +90,5 @@ class renamerUI(QtWidgets.QWidget):
      self.close_button = QtWidgets.QPushButton("Fermer")
      self.layout.addWidget(self.close_button)
 
+     self.setlayout(self.layout)
+
